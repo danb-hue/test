@@ -5,7 +5,6 @@ import base64, os
 
 app = FastAPI()
 
-# לאפשר גישה חיצונית (לבדיקות מקומיות)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
